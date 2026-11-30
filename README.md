@@ -6,10 +6,11 @@ Este repositório é o Desafio de Projeto que fecha o Bootcamp [Neo4j Certified 
 
 - **Nome:** Clodoaldo José de Souza
 - **Certificado:** https://graphacademy.neo4j.com/c/8c60a263-a1b6-4cd9-b371-ebc22e424ae3
+- **Certificado:** https://graphacademy.neo4j.com/c/acb50bc2-8911-4653-b32b-c32aa6e8b0f4
 
 ## Como Foi a Jornada (opcional)
 
-Em poucas linhas, conte como você se preparou, qual tema da prova deu mais trabalho e o que vem a seguir.
+Estudei por meio das trilhas da plataforma, revisando conceitos, realizando desafios práticos e reforçando os conteúdos com exercícios. Agora, o próximo passo é continuar aprimorando minhas habilidades, desenvolver novos projetos e buscar certificações ainda mais avançadas.
 
 ## Como Entregar
 
